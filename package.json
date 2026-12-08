@@ -1,6 +1,6 @@
 {
   "name": "korean-stt",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "오디오 파일을 텍스트로 변환하는 Node.js 라이브러리 | Transcribe audio files to text.",
   "keywords": [
     "korean",
