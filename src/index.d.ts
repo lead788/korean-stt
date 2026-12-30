@@ -22,7 +22,7 @@ export class ApickError extends Error {
 export interface TranscribeAudioInput {
 	/** 텍스트로 바꿀 음성 파일 한 개입니다(mp3, wmv, wav). */
 	audio: Buffer | Uint8Array | Blob | { path: string };
-	/** 음성의 언어 코드입니다. 생략하면 `ko`입니다. 실제 언어와 다르게 지정하면 결과가 부정확해집니다. */
+	/** 음성의 언어 코드입니다. 생략하면 `ko`입니다. `auto`는 자동 감지이며, 실제 언어와 다르게 지정하면 결과가 부정확해집니다. */
 	language?: string;
 	/** 무음·음악·잡음 구간에 실제로 말하지 않은 문구가 섞였을 때의 처리입니다. `flag`: 의심 구간에 `suspect: true` 표시, `remove`: 의심 구간을 결과에서 빼고 `text`를 다시 구성. 생략하면 처리하지 않습니다. */
 	artifact_filter?: string;
